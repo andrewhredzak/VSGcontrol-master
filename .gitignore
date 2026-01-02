@@ -1,0 +1,31 @@
+# Python specific
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+VSGcontrol_venv/
+# Editor-specific files
+.vscode/
+.idea/
+# Test and build artifacts
+dist/
+build/
+*.egg-info/
+# Logs and databases
+*.log
+*.sql
+db.sqlite3
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# andrew folders 
+notes/
+vector/
+archive/
+output/
